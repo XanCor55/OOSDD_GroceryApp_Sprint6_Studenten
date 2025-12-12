@@ -11,6 +11,6 @@ namespace Grocery.App
         {
         }
 
-        protected override MauiApp CreateMauiApp() => MauiProgram.CreateMauiApp();dgdfgfdf
+        protected override MauiApp CreateMauiApp() => MauiProgram.CreateMauiApp();dgdfgfdfrere
     }
 }
